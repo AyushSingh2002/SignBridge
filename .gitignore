@@ -1,0 +1,60 @@
+# ==============================================================================
+# SignBridge — Git Ignore Rules
+# ==============================================================================
+
+# --- Python Virtual Environment ---
+venv/
+env/
+ENV/
+.venv/
+
+# --- Byte-compiled / Optimized / Modules ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# --- Heavy Datasets & Raw Media (Do NOT commit large data files) ---
+ml/data/raw_videos/
+ml/data/landmarks/
+ml/data/processed/
+*.zip
+*.tar.gz
+*.tgz
+*.npy
+*.npz
+*.pt
+*.pth
+*.mp4
+*.MOV
+*.mov
+*.avi
+*.mkv
+
+# --- Model Checkpoints & Large Binaries ---
+ml/models/*.pth
+ml/models/*.task
+ml/models/*.onnx
+ml/models/*.tflite
+ml/models/confusion_matrix.png
+
+# --- macOS / OS System Files ---
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# --- IDE & Editor Settings ---
+.idea/
+.vscode/*
+!.vscode/settings.json
+*.swp
+*.swo
+
+# --- Logs & Environment Variables ---
+*.log
+.env
+.env.local
